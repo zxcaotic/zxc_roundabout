@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>zxc Roundabout</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="dial">
+  <svg viewBox="-100 -100 200 200" aria-hidden="true">
+    <circle class="track" r="88"/>
+    <circle id="grip" class="grip" r="88" pathLength="100"/>
+    <g id="wheel"></g>
+    <circle class="hub" r="39"/>
+  </svg>
+  <div class="hub-text"><b id="rpm">0</b><span id="rpmWord"></span></div>
+  <div id="sum"><b id="points">0</b><span id="pointsWord"></span></div>
+</div>
+<div id="hints"></div>
+<div id="toast" role="status"></div>
+<script src="js/kit.js"></script>
+<script src="js/dial.js"></script>
+</body>
+</html>
