@@ -96,10 +96,8 @@ You may use and change it on any server, also on one that earns money, and share
 
 This one is free. If you like how it is made, have a look at our other scripts for Qbox, QBCore, ESX and standalone servers at **[shop.zxcaotic.com](https://shop.zxcaotic.com)**.
 
-| [![zxc Sketchbook](docs/shop-sketchbook.webp)](https://shop.zxcaotic.com/package/zxc-sketchbook/) | [![zxc Sunline HUD](docs/shop-hud.webp)](https://shop.zxcaotic.com/package/zxc-sunline-hud/) |
-|:---:|:---:|
-| **[zxc Sketchbook](https://shop.zxcaotic.com/package/zxc-sketchbook/)**<br>A sketchbook your character really holds | **[zxc Sunline HUD](https://shop.zxcaotic.com/package/zxc-sunline-hud/)**<br>HUD with a weapon wheel |
-| [![zxc Sunline 3D Minimap](docs/shop-3d-minimap.webp)](https://shop.zxcaotic.com/package/zxc-sunline-3d-minimap/) | [![zxc Sunline Full Pack](docs/shop-full-pack.webp)](https://shop.zxcaotic.com/package/zxc-sunline-full-pack/) |
-| **[zxc Sunline 3D Minimap](https://shop.zxcaotic.com/package/zxc-sunline-3d-minimap/)**<br>The matching minimap | **[zxc Sunline Full Pack](https://shop.zxcaotic.com/package/zxc-sunline-full-pack/)**<br>Both Sunline scripts in one bundle |
+| [![zxc Skate](docs/shop-skate.webp)](https://shop.zxcaotic.com/package/zxc-skate/) | [![zxc Paper Plane](docs/shop-paperplane.webp)](https://shop.zxcaotic.com/package/zxc-paperplane/) | [![zxc Sketchbook](docs/shop-sketchbook.webp)](https://shop.zxcaotic.com/package/zxc-sketchbook/) |
+|:---:|:---:|:---:|
+| **[zxc Skate](https://shop.zxcaotic.com/package/zxc-skate/)**<br>Real flips, grabs and grinds on the map you already have | **[zxc Paper Plane](https://shop.zxcaotic.com/package/zxc-paperplane/)**<br>Write a note, fold it, throw it. Somebody will find it | **[zxc Sketchbook](https://shop.zxcaotic.com/package/zxc-sketchbook/)**<br>A sketchbook your character really holds |
 
 Help, ideas and news: [Discord](https://discord.gg/ZMy7gmz38y)
